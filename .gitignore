@@ -1,0 +1,24 @@
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.old
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Configuración de editores
+.idea/
+.DS_Store
+Thumbs.db
+
+# Respaldos de bases de datos
+*.bak.sql
+*_backup.sql
